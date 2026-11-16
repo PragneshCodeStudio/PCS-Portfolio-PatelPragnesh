@@ -61,7 +61,7 @@ const Footer = () => {
 
         <div className="flex flex-col-reverse gap-4 py-6 md:flex-row md:items-center md:justify-between">
           <p className="text-sm text-secondary-text">
-            Copyright {currentYear} {profile.name}. All rights reserved.
+            © {currentYear} {profile.name}. All rights reserved.
           </p>
 
           <div className="flex flex-wrap gap-x-5 gap-y-2">

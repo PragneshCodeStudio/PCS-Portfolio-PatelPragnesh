@@ -1,6 +1,6 @@
 import Button from '../../../components/ui/Button'
 import ImageWithFallback from '../../../components/ui/ImageWithFallback'
-import heroImage from '../../../assets/images/profile/hero-pragnesh-generated.png'
+import heroImage from '../../../assets/images/profile/Hero-Profile-v1.webp'
 import heroPlaceholderImage from '../../../assets/images/placeholders/placeholder-4_5.webp'
 import { socialLinks } from '../../../data/profile'
 
