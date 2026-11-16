@@ -32,7 +32,7 @@ const ProjectCard = ({ project, showAction = false, className = '' }) => {
           src={project.image}
           fallbackSrc={projectPlaceholderImage}
           alt={`${project.title} website preview`}
-          className="aspect-video w-full object-cover grayscale transition duration-500 group-hover:scale-[1.03] group-hover:grayscale-0"
+          className="aspect-video w-full object-cover transition duration-500 group-hover:scale-[1.03]"
           loading="lazy"
         />
       </div>
