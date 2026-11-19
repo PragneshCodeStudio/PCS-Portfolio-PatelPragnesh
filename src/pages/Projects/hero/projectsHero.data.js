@@ -7,7 +7,7 @@ export const columnSettings = [
 ]
 
 const curatedProjectIds = [
-  'neon-signs-depot', 'nirvi-collection', 'eye-shield',
+  'neon-signs-depot', 'nirvi-collection', 'img-secrets',
   'smooth-web', 'macro-optics', 'adam-x',
   'weeday', 'sona-mistry', '3d-web',
   'alpha-padel', 'weemush', 'alyn',

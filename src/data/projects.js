@@ -1,4 +1,4 @@
-import eyeShieldImage from "../assets/images/projects/Eye_Shield.webp";
+import imgSecretsImage from "../assets/images/projects/ImgSecrets.webp";
 import macroOpticsImage from "../assets/images/projects/MacroOptics.webp";
 import neonImage from "../assets/images/projects/Neon.webp";
 import alynImage from "../assets/images/projects/Alyn.webp";
@@ -13,14 +13,14 @@ import weemushImage from "../assets/images/projects/Weemush.webp";
 
 export const projects = [
   {
-    id: "eye-shield",
-    title: "Eye Shield Technology",
+    id: "img-secrets",
+    title: "IMG Secrets",
     description:
-      "Designed and developed a product website for post-operative eye protection, with clear paths to product details and inquiries.",
-    url: "https://eyeshield.wp.webcase.me/",
-    image: eyeShieldImage,
+      "Designed and developed a physician-led career advisory website for international medical graduates, with clear pathways to guidance, resources, and consultations.",
+    url: "https://imgsecrets.com/",
+    image: imgSecretsImage,
     category: "Company",
-    tags: ["Healthcare", "Product Website"],
+    tags: ["Healthcare", "Advisory Website"],
     featured: true,
   },
   {
