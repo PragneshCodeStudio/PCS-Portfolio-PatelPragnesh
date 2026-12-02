@@ -1,5 +1,5 @@
 import { FaLinkedinIn, FaCodepen, FaGithub } from "react-icons/fa6";
-import resumePdf from "../assets/documents/Pragnesh-CV-2026.pdf";
+import resumePdf from "../assets/documents/Pragnesh_CV_2026.pdf";
 
 export const profile = {
   name: "Patel Pragnesh",

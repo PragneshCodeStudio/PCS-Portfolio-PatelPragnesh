@@ -37,11 +37,21 @@ export const experience = [
     role: "Senior Web Designer",
     company: "Webvoltz",
     companyNote: "Company rebranded in mid 2025.",
-    duration: "May 2025 – Present",
+    duration: "May 2025 – 2026",
     // phase: "CAREER MILESTONE",
+    current: false,
+    description:
+      "Delivered web design, frontend, animation, and CMS work; collaborated with a MERN team to design and build React application interfaces, including redesigns.",
+    tags: ["Frontend", "React", "GSAP", "CMS"],
+  },
+  {
+    id: 5,
+    role: "Independent Frontend Developer & Senior Web Designer",
+    company: "Self-Employed",
+    duration: "2026 – Present",
     current: true,
     description:
-      "Delivering web design, frontend, animation, and CMS work; collaborated with a MERN team to design and build React application interfaces, including redesigns.",
-    tags: ["Independent Work", "React", "GSAP", "Quality Work"],
+      "Working independently on frontend development and web design, with a focus on responsive interfaces and interactive experiences.",
+    tags: ["Independent Work", "Frontend", "Web Design"],
   },
 ];
